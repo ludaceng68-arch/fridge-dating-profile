@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PROFILE =
-  "Emotionally available at 2 AM, keeps three kinds of cheese and one mysterious sauce from 2023, will open up for anyone willing to stand in my light and talk about their feelings.";
+  "Opens me at 1:37 a.m. for 'just water,' eats cold dumplings over the sink by 1:39, and by 1:44 is telling the cheese why their ex was wrong.";
 const MAX_CHARS = 200;
 
 if (
