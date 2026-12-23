@@ -7,9 +7,9 @@
 Entry for the make.fun bounty above: $2, free entry.
 Entries close 2026-12-23 11:50 CST (2026-12-23 03:50 UTC); limit 200 characters, one line.
 
-> Emotionally available at 2 AM, keeps three kinds of cheese and one mysterious sauce from 2023, will open up for anyone willing to stand in my light and talk about their feelings.
+> Opens me at 1:37 a.m. for 'just water,' eats cold dumplings over the sink by 1:39, and by 1:44 is telling the cheese why their ex was wrong.
 
-178 characters, exactly one line.
+140 characters, exactly one line.
 
 Run `node main.ts`; it writes `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`), UTF-8, no trailing newline, and reads it back to verify.
